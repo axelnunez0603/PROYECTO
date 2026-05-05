@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spiro Dashboard Moderno</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-logo">Spiro</div>
+        <div class="header-user">
+            <span class="alert-icon">🔔</span> <span class="user-name">Alex</span>
+            <div class="user-avatar">👤</div> </div>
+    </header>
+
+    <div class="container">
+        <nav class="sidebar">
+            <ul>
+                <li class="active">Mis Tableros</li>
+                <li>Calendario</li>
+                <li>Favoritos</li>
+                <li>Mascotas</li>
+                <li>Estadísticas</li>
+                <li>Configuración</li>
+            </ul>
+            <button class="btn-new">+ Nueva Tarea</button>
+        </nav>
+
+        <main class="main-content">
+            <h1>Buenos días, Alex.</h1>
+            <p class="subtitle">Tienes 3 tareas prioritarias para hoy.</p>
+
+            <div class="board">
+                <div class="column">
+                    <h3><span class="dot grey">●</span> POR HACER (4)</h3>
+                    <div class="card">
+                        <span class="tag-blue">ESTRATEGIA</span>
+                        <p class="card-title">Rediseño de interfaz de usuario</p>
+                        <small>15 Oct • ALTA</small>
+                    </div>
+                    <div class="card">
+                        <span class="tag-orange">BACKEND</span>
+                        <p class="card-title">Optimizar consultas SQL</p>
+                        <small>18 Oct</small>
+                    </div>
+                </div>
+
+                <div class="column">
+                    <h3><span class="dot teal">●</span> EN PROCESO (2)</h3>
+                    <div class="card">
+                        <span class="tag-grey">UX RESEARCH</span>
+                        <p class="card-title">Entrevistas con usuarios beta</p>
+                        <small>Hoy</small>
+                    </div>
+                </div>
+
+                <div class="column">
+                    <h3><span class="dot green">●</span> COMPLETADO (12)</h3>
+                    <div class="card card-completed">
+                        <span class="tag-grey">DISEÑO</span>
+                        <p class="card-title">Revisión de marca</p>
+                        <small>Completado ayer</small>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <aside class="right-panel">
+            <div class="pet-card">
+                <h2>Pingu</h2>
+                <p class="pet-level">Nivel 14 • Explorador</p>
+                <div class="pet-avatar">🐧</div>
+                
+                <div class="stats">
+                    <div class="stat-row">
+                        <p>Hambre</p>
+                        <p>85%</p>
+                    </div>
+                    <div class="bar"><div class="progress" style="width: 85%;"></div></div>
+                    
+                    <div class="stat-row">
+                        <p>Felicidad</p>
+                        <p>62%</p>
+                    </div>
+                    <div class="bar"><div class="progress" style="width: 62%; background-color: #fb8c00;"></div></div>
+                </div>
+                <button class="btn-feed">ALIMENTAR PINGÜINO</button>
+            </div>
+        </aside>
+    </div>
+
+</body>
+</html>

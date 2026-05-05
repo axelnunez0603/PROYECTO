@@ -1,0 +1,252 @@
+/* --- Configuración básica y Tipografía --- */
+body {
+    /* 1. Aplicamos la tipografía moderna */
+    font-family: 'Poppins', sans-serif; 
+    margin: 0;
+    background-color: #f4f7f9; /* Color de fondo muy suave */
+    color: #333;
+    display: flex;
+    flex-direction: column; /* Para que el header esté arriba y el container abajo */
+    height: 100vh;
+}
+
+/* --- NUEVO: Estilos del Encabezado --- */
+.main-header {
+    background-color: white;
+    padding: 10px 30px;
+    display: flex;
+    justify-content: space-between; /* Logo a la izquierda, usuario a la derecha */
+    align-items: center; /* Centrar verticalmente */
+    border-bottom: 1px solid #eee;
+    height: 50px;
+}
+
+.header-logo {
+    font-size: 24px;
+    font-weight: 600; /* Negrita moderna */
+    color: #00acc1;
+}
+
+.header-user {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Espacio entre los elementos del usuario */
+}
+
+.alert-icon {
+    font-size: 20px;
+    color: #666;
+    cursor: pointer;
+}
+
+.user-name {
+    font-weight: 400;
+}
+
+.user-avatar {
+    font-size: 24px;
+    background-color: #eee;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%; /* Círculo */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* --- Contenedor Principal (Flexbox) --- */
+.container {
+    display: flex; /* Esto pone las 3 columnas principales una al lado de la otra */
+    flex-grow: 1; /* Ocupa el resto de la altura */
+}
+
+/* --- Barra Lateral Izquierda --- */
+.sidebar {
+    width: 220px;
+    background-color: white;
+    padding: 30px 20px;
+    border-right: 1px solid #eee;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar li {
+    padding: 12px 15px;
+    color: #666;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 5px;
+    font-weight: 300; /* Texto más fino */
+}
+
+.sidebar li.active {
+    background-color: #e0f7fa;
+    color: #00acc1;
+    font-weight: 600; /* Texto más grueso para el activo */
+}
+
+.btn-new {
+    background-color: #00acc1;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 30px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* --- Contenido Central (Pizarra) --- */
+.main-content {
+    flex-grow: 1; /* Estira esta zona para ocupar el espacio */
+    padding: 40px;
+}
+
+.main-content h1 {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #666;
+    margin-top: 0;
+    margin-bottom: 30px;
+    font-weight: 300;
+}
+
+.board {
+    display: flex;
+    gap: 25px; /* Espacio entre columnas */
+}
+
+.column {
+    width: 280px; /* Ancho fijo para cada columna */
+}
+
+.column h3 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #666;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Puntos de color para los títulos */
+.dot { font-size: 10px; }
+.dot.grey { color: #aaa; }
+.dot.teal { color: #00acc1; }
+.dot.green { color: #4caf50; }
+
+/* --- Tarjetas de Tareas --- */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05); /* Sombra suave */
+}
+
+.card-completed {
+    border: 2px solid #e0e0e0; /* Un borde para las completadas */
+    background-color: #f9f9f9;
+    opacity: 0.8; /* Un poco transparentes */
+}
+
+.card-title {
+    font-weight: 600;
+    font-size: 15px;
+    margin: 10px 0;
+}
+
+.card small {
+    color: #888;
+    font-size: 12px;
+}
+
+/* Etiquetas de las tarjetas */
+.tag-blue { background: #e0f7fa; color: #00acc1; font-size: 11px; padding: 4px 10px; border-radius: 6px; font-weight: 600;}
+.tag-orange { background: #fff3e0; color: #fb8c00; font-size: 11px; padding: 4px 10px; border-radius: 6px; font-weight: 600;}
+.tag-grey { background: #eee; color: #666; font-size: 11px; padding: 4px 10px; border-radius: 6px; font-weight: 600;}
+
+/* --- Panel del Pingüino (Derecha) --- */
+.right-panel {
+    width: 320px;
+    padding: 40px;
+}
+
+.pet-card {
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.pet-card h2 {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.pet-level {
+    color: #888;
+    font-size: 14px;
+    margin-top: 0;
+    font-weight: 300;
+}
+
+.pet-avatar {
+    font-size: 100px; /* Pingüino grande */
+    margin: 30px 0;
+}
+
+/* Barras de estadísticas */
+.stats {
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.stat-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #555;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+.stat-row p { margin: 0; }
+
+.bar {
+    background: #eee;
+    height: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    overflow: hidden; /* Para que el progreso no se salga */
+}
+
+.progress {
+    background: #00acc1;
+    height: 100%;
+    border-radius: 5px;
+}
+
+.btn-feed {
+    background-color: #00acc1;
+    color: white;
+    border: none;
+    padding: 15px;
+    width: 100%;
+    border-radius: 25px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+}
